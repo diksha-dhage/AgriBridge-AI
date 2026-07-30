@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Orders | AgriBridge AI</title>
+
+    <link rel="stylesheet" href="../css/my-order.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>AgriBridge AI</h2>
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="buyer-dashboard.html">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="search-crop.html">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Search Crops
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="my-order.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    My Order
+                </a>
+            </li>
+
+            <li>
+                <a href="my-request.html">
+                    <i class="fa-regular fa-file-lines"></i>
+                    My Request
+                </a>
+            </li>
+
+            <li>
+                <a href="profile.html">
+                    <i class="fa-regular fa-user"></i>
+                    Profile
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <!-- Header -->
+
+        <div class="header">
+
+            <div class="menu-icon">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <div class="header-right">
+
+                <i class="fa-regular fa-bell"></i>
+
+                <div class="user">
+
+                    <img src="../image/buyer.png" alt="buyer">
+
+                    <div>
+                        <h4>Green Valley Store</h4>
+                        <p>Amit Shah</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!-- Tabs -->
+
+        <div class="tabs">
+
+            <button class="tab active">All (3)</button>
+            <button class="tab">Confirmed (3)</button>
+            <button class="tab">Completed (0)</button>
+
+        </div>
+
+        <!-- Order List -->
+
+        <div class="order-list">
+
+            <!-- Order 1 -->
+
+            <div class="order-card">
+
+                <img src="../image/tomato img.png" alt="Tomato img">
+
+                <div class="order-info">
+
+                    <h3>Tomato</h3>
+
+                    <p><strong>To:</strong> Ramesh Patil</p>
+
+                    <p><strong>Qty:</strong> 150 kg</p>
+
+                    <p><strong>Price:</strong> ₹24/kg</p>
+
+                    <p><strong>Order Date:</strong> 21 May 2025</p>
+
+                </div>
+
+                <div class="order-status">
+
+                    <span class="status confirmed">
+                        Confirmed
+                    </span>
+
+                    <button class="details-btn">
+                        View Details
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Order 2 -->
+
+            <div class="order-card">
+
+                <img src="../image/onion img.png" alt="Onion img">
+
+                <div class="order-info">
+
+                    <h3>Onion</h3>
+
+                    <p><strong>To:</strong> Pranav Pawar</p>
+
+                    <p><strong>Qty:</strong> 100 kg</p>
+
+                    <p><strong>Price:</strong> ₹20/kg</p>
+
+                    <p><strong>Order Date:</strong> 18 May 2025</p>
+
+                </div>
+
+                <div class="order-status">
+
+                    <span class="status confirmed">
+                        Confirmed
+                    </span>
+
+                    <button class="details-btn">
+                        View Details
+                    </button>
+
+                </div>
+
+            </div>
+            <!-- Order 3 -->
+
+            <div class="order-card">
+
+                <img src="../image/potato img.png" alt="Potato img">
+
+                <div class="order-info">
+
+                    <h3>Potato</h3>
+
+                    <p><strong>To:</strong> Amit More</p>
+
+                    <p><strong>Qty:</strong> 50 kg</p>
+
+                    <p><strong>Price:</strong> ₹19/kg</p>
+
+                    <p><strong>Order Date:</strong> 16 May 2025</p>
+
+                </div>
+
+                <div class="order-status">
+
+                    <span class="status confirmed">
+                        Confirmed
+                    </span>
+
+                    <button class="details-btn">
+                        View Details
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- JavaScript -->
+
+<script src="../js/my-order.js"></script>
+
+</body>
+</html>

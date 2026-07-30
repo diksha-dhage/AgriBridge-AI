@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Farmer Dashboard</title>
+
+<link rel="stylesheet" href="../css/farmer-dashboard.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<h2>AgriBridge AI</h2>
+
+<ul>
+
+<li class="active">
+<a href="farmer-dashboard.html">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</a>
+</li>
+
+<li>
+<a href="add-crop.html">
+<i class="fa-solid fa-plus"></i>
+Add Crop
+</a>
+</li>
+
+<li>
+<a href="my-crops.html">
+<i class="fa-solid fa-seedling"></i>
+My Crops
+</a>
+</li>
+
+<li>
+<a href="buyer-request.html">
+<i class="fa-solid fa-cart-shopping"></i>
+Buyer Request
+</a>
+</li>
+
+<li>
+<a href="profile.html">
+<i class="fa-solid fa-user"></i>
+Profile
+</a>
+</li>
+
+<li>
+<a href="#">
+<i class="fa-solid fa-right-from-bracket"></i>
+Logout
+</a>
+</li>
+
+</ul>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<header>
+
+<div>
+
+<h2>Welcome Back Ramesh Patil !</h2>
+
+<p>Here's what's happening on your farm today.</p>
+
+</div>
+
+<div class="header-right">
+
+<i class="fa-regular fa-bell notification"></i>
+
+<div class="profile">
+
+<img src="../image/profile.png" alt="profile">
+
+<div>
+
+<h4>Ramesh Patil</h4>
+
+<p>Farmer</p>
+
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- Dashboard Cards -->
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-seedling"></i>
+
+<h2>12</h2>
+
+<p>My Crops</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-regular fa-message"></i>
+
+<h2>5</h2>
+
+<p>Buyer Requests</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-box"></i>
+
+<h2>3</h2>
+
+<p>Orders Sold</p>
+
+</div>
+
+</div>
+
+<div class="dashboard-content">
+    <!-- Recent My Crops -->
+
+<div class="left-section">
+
+<h3>Recent My Crops</h3>
+
+<div class="crop-card">
+
+<img src="../image/tomato img.png" alt="Tomato img">
+
+<div class="crop-info">
+
+<h4>Tomato</h4>
+
+<p>Quantity : 200 kg</p>
+
+<p>Price : ₹25/kg</p>
+
+<p>Listed on : 20 May 2024</p>
+
+</div>
+
+<div class="crop-action">
+
+<span class="active">Active</span>
+
+<div class="btn-group">
+
+<button class="edit-btn">Edit</button>
+
+<button class="delete-btn">Delete</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="crop-card">
+
+<img src="../image/onion img.png" alt="Onion img">
+
+<div class="crop-info">
+
+<h4>Onion</h4>
+
+<p>Quantity : 150 kg</p>
+
+<p>Price : ₹20/kg</p>
+
+<p>Listed on : 18 May 2024</p>
+
+</div>
+
+<div class="crop-action">
+
+<span class="active">Active</span>
+
+<div class="btn-group">
+
+<button class="edit-btn">Edit</button>
+
+<button class="delete-btn">Delete</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="crop-card">
+
+<img src="../image/potato img.png" alt="Potato img">
+
+<div class="crop-info">
+
+<h4>Potato</h4>
+
+<p>Quantity : 300 kg</p>
+
+<p>Price : ₹18/kg</p>
+
+<p>Listed on : 10 May 2024</p>
+
+</div>
+
+<div class="crop-action">
+
+<span class="inactive">Inactive</span>
+
+<div class="btn-group">
+
+<button class="edit-btn">Edit</button>
+
+<button class="delete-btn">Delete</button>
+
+</div>
+
+</div>
+
+</div>
+
+<button class="view-btn">
+
+View All Crops
+
+</button>
+
+</div>
+<!-- Recent Buyer Requests -->
+
+<div class="right-section">
+
+<h3>Recent Buyer Requests</h3>
+
+<div class="request-card">
+
+<div class="request-info">
+
+<h4>Ramesh Traders</h4>
+
+<p>Crop : Tomato</p>
+
+<p>Quantity : 100 kg</p>
+
+<p>Price Offered : ₹24/kg</p>
+
+<p>9123456780</p>
+
+</div>
+
+<div class="request-action">
+
+<span class="pending">Pending</span>
+
+<div class="btn-group">
+
+<button class="accept-btn">Accept</button>
+
+<button class="reject-btn">Reject</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="request-card">
+
+<div class="request-info">
+
+<h4>Krishna Mart</h4>
+
+<p>Crop : Onion</p>
+
+<p>Quantity : 50 kg</p>
+
+<p>Price Offered : ₹19/kg</p>
+
+<p>9876543210</p>
+
+</div>
+
+<div class="request-action">
+
+<span class="pending">Pending</span>
+
+<div class="btn-group">
+
+<button class="accept-btn">Accept</button>
+
+<button class="reject-btn">Reject</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="request-card">
+
+<div class="request-info">
+
+<h4>Green Valley Store</h4>
+
+<p>Crop : Potato</p>
+
+<p>Quantity : 100 kg</p>
+
+<p>Price Offered : ₹18/kg</p>
+
+<p>9012345678</p>
+
+</div>
+
+<div class="request-action">
+
+<span class="accepted">Accepted</span>
+
+</div>
+
+</div>
+
+<button class="view-btn">
+
+View All Requests
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="../js/farmer-dashboard.js"></script>
+
+</body>
+
+</html>

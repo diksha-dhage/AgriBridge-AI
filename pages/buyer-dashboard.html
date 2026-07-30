@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buyer Dashboard | AgriBridge AI</title>
+
+    <link rel="stylesheet" href="../css/buyer-dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>AgriBridge AI</h2>
+
+        <ul>
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Search Crop
+            </li>
+
+            <li>
+                <i class="fa-solid fa-cart-shopping"></i>
+                My Orders
+            </li>
+
+            <li>
+                <i class="fa-solid fa-file-lines"></i>
+                My Requests
+            </li>
+
+            <li>
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </li>
+
+            <li>
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <input
+            type="text"
+            id="searchBox"
+            placeholder="Search crops...">
+
+            <div class="user">
+
+                <i class="fa-regular fa-bell"></i>
+
+                <img src="../image/buyer.png">
+
+                <div>
+
+                    <h4>Green Valley Store</h4>
+
+                    <p>Amit Shah</p>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-seedling"></i>
+
+                <h2>2</h2>
+
+                <p>Available Crops</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <h2>8</h2>
+
+                <p>My Requests</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h2>2</h2>
+
+                <p>Confirmed</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <h2>9</h2>
+
+                <p>Favorites</p>
+
+            </div>
+
+        </section>
+
+        <!-- Recommended Crops -->
+
+        <section class="crop-section">
+
+            <h2>Recommended Crops For You</h2>
+
+            <div class="crop-list">
+                <!-- Tomato -->
+
+            <div class="crop-card">
+
+                <img src="../image/tomato img.png" alt="Tomato img">
+
+                <div class="crop-info">
+
+                    <h3>Tomato</h3>
+
+                    <p>₹25 / kg</p>
+
+                    <span>Pune, Maharashtra</span>
+
+                    <small>200 kg Available</small>
+
+                </div>
+
+                <button class="fav-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <!-- Onion -->
+
+            <div class="crop-card">
+
+                <img src="../image/onion img.png" alt="Onion img">
+
+                <div class="crop-info">
+
+                    <h3>Onion</h3>
+
+                    <p>₹25 / kg</p>
+
+                    <span>Nashik, Maharashtra</span>
+
+                    <small>150 kg Available</small>
+
+                </div>
+
+                <button class="fav-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <!-- Potato -->
+
+            <div class="crop-card">
+
+                <img src="../image/potato img.png" alt="Potato img">
+
+                <div class="crop-info">
+
+                    <h3>Potato</h3>
+
+                    <p>₹25 / kg</p>
+
+                    <span>Solapur, Maharashtra</span>
+
+                    <small>300 kg Available</small>
+
+                </div>
+
+                <button class="fav-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    </main>
+
+</div>
+
+<script src="../js/buyer-dashboard.js"></script>
+
+</body>
+</html>

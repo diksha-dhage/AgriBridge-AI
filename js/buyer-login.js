@@ -1,23 +1,23 @@
-// ======================================
+// ==========================================
 // Buyer Login JavaScript
 // AgriBridge AI
-// ======================================
+// ==========================================
 
 // Show / Hide Password
 
 const password = document.getElementById("password");
 const togglePassword = document.getElementById("togglePassword");
 
-togglePassword.addEventListener("click", () => {
+togglePassword.addEventListener("click", function () {
 
-    if(password.type === "password"){
+    if (password.type === "password") {
 
         password.type = "text";
 
         togglePassword.classList.remove("fa-eye");
         togglePassword.classList.add("fa-eye-slash");
 
-    }else{
+    } else {
 
         password.type = "password";
 
@@ -28,22 +28,22 @@ togglePassword.addEventListener("click", () => {
 
 });
 
-// ======================================
+// ==========================================
 // Login Form Validation
-// ======================================
+// ==========================================
 
 const loginForm = document.getElementById("loginForm");
 
-loginForm.addEventListener("submit", function(e){
+loginForm.addEventListener("submit", function (e) {
 
     e.preventDefault();
 
     const email = document.getElementById("email").value.trim();
-    const pass = password.value.trim();
+    const pass = document.getElementById("password").value.trim();
 
-    if(email === "" || pass === ""){
+    if (email === "" || pass === "") {
 
-        alert("Please fill all fields.");
+        alert("Please fill all the fields!");
         return;
 
     }
@@ -56,16 +56,16 @@ loginForm.addEventListener("submit", function(e){
 
 });
 
-// ======================================
+// ==========================================
 // Login as Buyer Button
-// ======================================
+// ==========================================
 
 const buyerBtn = document.querySelector(".buyer-btn");
 
-buyerBtn.addEventListener("click", function(){
+buyerBtn.addEventListener("click", function () {
 
     window.location.href = "buyer-dashboard.html";
 
 });
 
-console.log("✅ Buyer Login Page Loaded Successfully");
+console.log("Buyer Login Page Loaded Successfully");

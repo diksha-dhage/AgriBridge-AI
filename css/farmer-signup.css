@@ -1,0 +1,355 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.signup-container {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+
+    overflow: hidden;
+
+    background: #ffffff;
+}
+
+
+/* =========================================
+   LEFT IMAGE SECTION
+========================================= */
+
+.left-panel {
+    width: 45%;
+    height: 100vh;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+}
+
+.left-panel img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+
+/* =========================================
+   RIGHT SECTION
+========================================= */
+
+.right-panel {
+    width: 55%;
+    height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background: #ffffff;
+
+    padding: 40px 70px;
+}
+
+
+/* =========================================
+   SIGNUP CONTENT
+========================================= */
+
+.signup-content {
+    width: 100%;
+    max-width: 500px;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.signup-content h1 {
+    text-align: center;
+
+    color: #222222;
+
+    font-size: 30px;
+
+    font-weight: 600;
+
+    margin-bottom: 5px;
+}
+
+
+/* =========================================
+   SUBTITLE
+========================================= */
+
+.subtitle {
+    text-align: center;
+
+    color: #999999;
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+#farmerSignupForm {
+    width: 100%;
+}
+
+
+/* =========================================
+   INPUT BOX
+========================================= */
+
+.input-box {
+    width: 100%;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+    border-bottom: 1px solid #dddddd;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   LEFT ICON
+========================================= */
+
+.input-box > i:first-child {
+    width: 28px;
+
+    flex-shrink: 0;
+
+    color: #555555;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   INPUT
+========================================= */
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    padding: 0 8px;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    color: #333333;
+}
+
+
+.input-box input::placeholder {
+    color: #aaaaaa;
+}
+
+
+/* =========================================
+   INPUT FOCUS
+========================================= */
+
+.input-box:focus-within {
+    border-bottom-color: #2E7D32;
+}
+
+.input-box:focus-within > i:first-child {
+    color: #2E7D32;
+}
+
+
+/* =========================================
+   PASSWORD EYE
+========================================= */
+
+.password-box .toggle-password {
+    position: absolute;
+
+    right: 5px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: auto;
+
+    color: #777777;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+.password-box .toggle-password:hover {
+    color: #2E7D32;
+}
+
+
+/* =========================================
+   SIGN UP BUTTON
+========================================= */
+
+.signup-btn {
+    width: 100%;
+    height: 45px;
+
+    margin-top: 10px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: #2E7D32;
+
+    color: #ffffff;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.signup-btn:hover {
+    background: #1B5E20;
+}
+
+
+/* =========================================
+   LOGIN TEXT
+========================================= */
+
+.login-text {
+    text-align: center;
+
+    margin-top: 13px;
+
+    color: #888888;
+
+    font-size: 13px;
+}
+
+
+.login-text a {
+    color: #2E7D32;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .left-panel {
+        width: 40%;
+    }
+
+    .right-panel {
+        width: 60%;
+
+        padding: 35px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .left-panel {
+        display: none;
+    }
+
+    .right-panel {
+        width: 100%;
+
+        padding: 30px;
+    }
+
+    .signup-content {
+        max-width: 500px;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .right-panel {
+        padding: 20px;
+    }
+
+    .signup-content h1 {
+        font-size: 26px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+
+        margin-bottom: 25px;
+    }
+
+    .input-box {
+        height: 46px;
+    }
+
+    .signup-btn {
+        height: 44px;
+    }
+
+}

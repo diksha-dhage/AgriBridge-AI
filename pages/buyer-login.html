@@ -15,25 +15,28 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 </head>
 
 <body>
 
-<div class="login-container">
+<div class="container">
 
     <!-- Left Section -->
 
-    <div class="left-panel">
+    <div class="left-section">
 
-        <img src="../image/nature image.png" alt="nature image">
+        <img src="../image/nature image.png" alt="Farm Image">
 
         <div class="overlay">
 
             <h1>AgriBridge AI</h1>
 
-            <h2>Premium Quality,<br>Direct From Farmer</h2>
+            <p>
+                Premium Quality<br>
+                Direct From Farmer
+            </p>
 
         </div>
 
@@ -41,88 +44,47 @@
 
     <!-- Right Section -->
 
-    <div class="right-panel">
+    <div class="right-section">
 
-        <h1>Welcome Back!</h1>
+        <div class="login-card">
 
-        <p>Login to your account</p>
+            <h2>Welcome Back!</h2>
 
-        <form id="loginForm">
+            <span>Login to continue</span>
 
-            <!-- Email -->
+            <form id="loginForm">
 
-            <div class="input-box">
+                <div class="input-group">
 
-                <input type="text"
-                       id="email"
-                       placeholder="Mobile Number / Email"
-                       required>
+                    <label>Email / Mobile</label>
 
-            </div>
+                    <input
+                        type="text"
+                        id="email"
+                        placeholder="Enter Email or Mobile">
 
-            <!-- Password -->
+                </div>
 
-            <div class="input-box password-box">
+                <div class="input-group">
 
-                <input type="password"
-                       id="password"
-                       placeholder="Password"
-                       required>
+                    <label>Password</label>
 
-                <i class="fa-regular fa-eye"
-                   id="togglePassword"></i>
+                    <div class="password-box">
 
-            </div>
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter Password">
 
-            <div class="forgot">
+                        <i class="fa-regular fa-eye"
+                           id="togglePassword"></i>
 
-                <a href="#">Forgot Password?</a>
+                    </div>
 
-            </div>
-            <!-- Login Button -->
+                </div>
 
-            <button type="submit" class="login-btn">
+                <div class="forgot">
 
-                Login
+                    <a href="#">Forgot Password?</a>
 
-            </button>
-
-            <div class="divider">
-
-                <span>OR</span>
-
-            </div>
-
-            <!-- Login as Buyer -->
-
-            <button type="button" class="buyer-btn">
-
-                Login as Buyer
-
-            </button>
-
-            <!-- Signup -->
-
-            <div class="signup">
-
-                <p>
-
-                    Don't have an account?
-
-                    <a href="buyer-signup.html">Sign Up</a>
-
-                </p>
-
-            </div>
-
-        </form>
-
-    </div>
-
-</div>
-
-<script src="../js/buyer-login.js"></script>
-
-</body>
-
-</html>
+                </div>

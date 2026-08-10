@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Crop</title>
+
+<link rel="stylesheet" href="../CSS/Style/AddCrop.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <h2>🌿 AgriBridge AI</h2>
+
+        <ul>
+            <li>🏠 Dashboard</li>
+            <li class="active">🌾 Add Crop</li>
+            <li>📦 My Crops</li>
+            <li>🛒 Buyer Requests</li>
+            <li>👤 Profile</li>
+            <li>🚪 Logout</li>
+        </ul>
+
+    </div>
+
+    <!-- Main -->
+
+    <div class="main">
+
+        <!-- Header -->
+
+        <header>
+
+            <h1>Add New Crop</h1>
+
+            <div class="user">
+                🔔 👤 Ramesh Patil
+            </div>
+
+        </header>
+
+        <!-- Form -->
+
+        <div class="form-box">
+
+            <label>Crop Name</label>
+            <input type="text" id="cropName" placeholder="Enter crop name">
+
+            <label>Category</label>
+            <select id="category">
+                <option value="">Select Category</option>
+                <option>Vegetable</option>
+                <option>Fruit</option>
+                <option>Grain</option>
+                <option>Pulses</option>
+            </select>
+
+            <label>Quantity (kg)</label>
+            <input type="number" id="quantity" placeholder="Enter Quantity">
+
+            <label>Price (₹/kg)</label>
+            <input type="number" id="price" placeholder="Enter Price">
+
+            <label>Description</label>
+            <textarea id="description" rows="4" placeholder="Enter Description"></textarea>
+
+            <label>Upload Crop Image</label>
+            <input type="file" id="image">
+
+            <button class="submit-btn" onclick="submitCrop()">
+                Submit Crop
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../JS/Script.js/AddCrop.js"></script>
+
+</body>
+</html>

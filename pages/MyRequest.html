@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Request</title>
+
+    <link rel="stylesheet" href="../CSS/Style/MyRequest.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <h2>AgriBridge AI</h2>
+
+        <ul>
+
+            <li><i class="fa fa-home"></i> Dashboard</li>
+
+            <li><i class="fa fa-search"></i> Search Crops</li>
+
+            <li><i class="fa fa-cart-shopping"></i> My Order</li>
+
+            <li class="active"><i class="fa fa-file"></i> My Request</li>
+
+            <li><i class="fa fa-user"></i> Profile</li>
+
+            <li><i class="fa fa-right-from-bracket"></i> Logout</li>
+
+        </ul>
+
+    </div>
+
+    <!-- Main -->
+
+    <div class="main">
+    
+        <!-- Header -->
+
+        <div class="header">
+
+            <h2>My Request</h2>
+
+            <div class="user">
+
+                <i class="fa-regular fa-bell"></i>
+
+               <div class="profile">
+                <img src="../Images/profile.jpg" alt="Profile">
+                <div class="user-info">
+                    <h4>Green Valley Store</h4>
+                    <p>Amit Shah</p>
+                </div>
+               </div>
+
+                
+
+            </div>
+
+        </div>
+
+        <!-- Tabs -->
+
+        <div class="tabs">
+
+            <button onclick="showTab('all')">All (5)</button>
+
+            <button onclick="showTab('pending')">Pending (3)</button>
+
+            <button onclick="showTab('accepted')">Accepted (1)</button>
+
+            <button onclick="showTab('rejected')">Rejected (1)</button>
+
+        </div>
+
+        <!-- Card 1 -->
+
+        <div class="card pending">
+
+            <img src="../Images/tomato.jpg">
+
+            <div class="details">
+
+                <h3>Tomato</h3>
+
+                <p>To : Ramesh Patil</p>
+
+                <p>Qty : 150 kg</p>
+
+                <p>Price : ₹24/kg</p>
+
+                <p>20 May 2025</p>
+
+            </div>
+
+            <div class="status pending-btn">
+
+                Pending
+
+            </div>
+
+        </div>
+
+        <!-- Card 2 -->
+
+        <div class="card pending">
+
+            <img src="../Images/onion.jpg">
+
+            <div class="details">
+
+                <h3>Onion</h3>
+
+                <p>To : Pravin Pawar</p>
+
+                <p>Qty : 100 kg</p>
+
+                <p>Price : ₹20/kg</p>
+
+                <p>18 May 2025</p>
+
+            </div>
+
+            <div class="status pending-btn">
+
+                Pending
+
+            </div>
+
+        </div>
+
+        <!-- Card 3 -->
+
+        <div class="card accepted">
+
+            <img src="../Images/potato.jpg">
+
+            <div class="details">
+
+                <h3>Potato</h3>
+
+                <p>To : Amit More</p>
+
+                <p>Qty : 50 kg</p>
+
+                <p>Price : ₹19/kg</p>
+
+                <p>15 May 2025</p>
+
+            </div>
+
+            <div class="status accepted-btn">
+
+                Accepted
+
+            </div>
+
+        </div>
+
+        <!-- Card 4 -->
+
+        <div class="card rejected">
+
+            <img src="../Images/carrot.jpg">
+
+            <div class="details">
+
+                <h3>Carrot</h3>
+
+                <p>To : Suresh Pawar</p>
+
+                <p>Qty : 30 kg</p>
+
+                <p>Price : ₹15/kg</p>
+
+                <p>12 May 2025</p>
+
+            </div>
+
+            <div class="status rejected-btn">
+
+                Rejected
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../JS/Script.js/MyRequest.js"></script>
+
+</body>
+</html>

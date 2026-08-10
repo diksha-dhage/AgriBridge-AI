@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Request</title>
+    <link rel="stylesheet" href="../CSS/Style/SendRequest.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="product-card">
+
+        <img src="../Images/tomato.jpg" alt="Tomato">
+
+        <div class="product-info">
+            <h2>Tomato</h2>
+            <h3>₹25 / kg</h3>
+
+            <p><strong>Available:</strong> 200 kg</p>
+            <p><strong>Farmer:</strong> Ramesh Patil</p>
+        </div>
+
+    </div>
+
+    <form class="request-form">
+
+        <label>Quantity (kg)</label>
+        <input type="number" id="quantity" placeholder="Enter quantity">
+
+        <label>Your Offered Price (₹/kg)</label>
+        <input type="number" id="price" placeholder="Enter price">
+
+        <label>Message (Optional)</label>
+        <textarea id="message" rows="5" maxlength="150"
+        placeholder="Write a message to farmer..."></textarea>
+
+        <button type="button" onclick="sendRequest()">
+            Send Request
+        </button>
+
+    </form>
+
+</div>
+
+<script src="../JS/Script.js/SendRequest.js"></script>
+
+</body>
+</html>

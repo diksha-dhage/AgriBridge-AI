@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgriBridge AI - Manage Farmers</title>
+
+    <!-- Font Awesome icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="/AgriBridge-AI/Admin-Panel/Css-pages/Manage-Farmer.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- =====================================================
+         HEADER
+         ===================================================== -->
+    <header class="topbar">
+
+        <div class="brand-area">
+
+            <div class="brand">
+                <span>AgriBridge</span> AI
+            </div>
+
+            <button class="menu-btn" type="button">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+
+        <div class="admin-area">
+
+            <button class="notification-btn" type="button">
+                <i class="fa-regular fa-bell"></i>
+                <span class="notification-dot"></span>
+            </button>
+
+            <div class="admin-profile">
+
+                <div class="avatar">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+
+                <div class="admin-text">
+                    <strong>Welcome,Admin</strong>
+                    <span>Administrator</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN LAYOUT
+         ===================================================== -->
+    <div class="main-layout">
+
+
+        <!-- =================================================
+             SIDEBAR
+             ================================================= -->
+        <aside class="sidebar">
+
+            <nav class="nav-menu">
+
+                <a href="/AgriBridge-AI/Admin-Panel/Html-pages/Admin-Dashboard.html" class="nav-item">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="/AgriBridge-AI/Admin-Panel/Html-pages/Manage-Farmers.html" class="nav-item active">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <span>Manage Farmers</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <span>Manage Buyers</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-table-cells"></i>
+                    <span>Manage Crops</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <span>Analytics</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Reports &amp; Revenue</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- =================================================
+             PAGE CONTENT
+             ================================================= -->
+        <main class="content">
+
+
+            <!-- SEARCH -->
+            <div class="search-row">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        placeholder="Search farmers by name or mobile..."
+                    >
+
+                </div>
+
+                <button class="filter-icon" type="button">
+                    <i class="fa-solid fa-filter"></i>
+                </button>
+
+            </div>
+
+
+            <!-- FILTERS -->
+            <div class="filter-tabs">
+
+                <button class="filter-tab active" type="button">
+                    All (9)
+                </button>
+
+                <button class="filter-tab" type="button">
+                    Active (0)
+                </button>
+
+                <button class="filter-tab" type="button">
+                    Inactive (0)
+                </button>
+
+                <button class="filter-tab" type="button">
+                    Verified (0)
+                </button>
+
+            </div>
+
+
+            <!-- =================================================
+                 FARMER LIST
+                 IMPORTANT:
+                 This is ONE column.
+                 CSS makes this section scroll.
+                 ================================================= -->
+            <section class="farmer-list">
+
+
+                <!-- FARMER 1 -->
+                <article class="farmer-card">
+
+                    <div class="farmer-photo">
+                        <img src="/AgriBridge-AI/image/farmer.png" alt="Suresh Pawar">
+                    </div>
+
+                    <div class="farmer-info">
+
+                        <h3>Suresh Pawar</h3>
+
+                        <p>
+                            <i class="fa-solid fa-phone"></i>
+                            9876543210
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Pune, Maharashtra
+                        </p>
+
+                        <div class="farmer-meta">
+                            <span>Crops: 5</span>
+                            <span>Joined: 12 Jun 2024</span>
+                        </div>
+
+                    </div>
+
+                    <div class="farmer-status">
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                        <div class="action-buttons">
+                            <button class="view-btn" type="button">View</button>
+                            <button class="edit-btn" type="button">Edit</button>
+                            <button class="delete-btn" type="button">Delete</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FARMER 2 -->
+                <article class="farmer-card">
+
+                    <div class="farmer-photo">
+                        <img src="/AgriBridge-AI/image/farmer.png" alt="Rahul Patil">
+                    </div>
+
+                    <div class="farmer-info">
+
+                        <h3>Rahul Patil</h3>
+
+                        <p>
+                            <i class="fa-solid fa-phone"></i>
+                            9876543211
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Pune, Maharashtra
+                        </p>
+
+                        <div class="farmer-meta">
+                            <span>Crops: 7</span>
+                            <span>Joined: 18 Jun 2024</span>
+                        </div>
+
+                    </div>
+
+                    <div class="farmer-status">
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                        <div class="action-buttons">
+                            <button class="view-btn" type="button">View</button>
+                            <button class="edit-btn" type="button">Edit</button>
+                            <button class="delete-btn" type="button">Delete</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FARMER 3 -->
+                <article class="farmer-card">
+
+                    <div class="farmer-photo">
+                        <img src="/AgriBridge-AI/image/farmer.png" alt="Amit Shinde">
+                    </div>
+
+                    <div class="farmer-info">
+
+                        <h3>Amit Shinde</h3>
+
+                        <p>
+                            <i class="fa-solid fa-phone"></i>
+                            9876543212
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Nashik, Maharashtra
+                        </p>
+
+                        <div class="farmer-meta">
+                            <span>Crops: 4</span>
+                            <span>Joined: 22 Jun 2024</span>
+                        </div>
+
+                    </div>
+
+                    <div class="farmer-status">
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                        <div class="action-buttons">
+                            <button class="view-btn" type="button">View</button>
+                            <button class="edit-btn" type="button">Edit</button>
+                            <button class="delete-btn" type="button">Delete</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FARMER 4 -->
+                <article class="farmer-card">
+
+                    <div class="farmer-photo">
+                        <img src="/AgriBridge-AI/image/farmer.png" alt="Vijay More">
+                    </div>
+
+                    <div class="farmer-info">
+
+                        <h3>Vijay More</h3>
+
+                        <p>
+                            <i class="fa-solid fa-phone"></i>
+                            9876543213
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Satara, Maharashtra
+                        </p>
+
+                        <div class="farmer-meta">
+                            <span>Crops: 6</span>
+                            <span>Joined: 27 Jun 2024</span>
+                        </div>
+
+                    </div>
+
+                    <div class="farmer-status">
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                        <div class="action-buttons">
+                            <button class="view-btn" type="button">View</button>
+                            <button class="edit-btn" type="button">Edit</button>
+                            <button class="delete-btn" type="button">Delete</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FARMER 5 -->
+                <article class="farmer-card">
+
+                    <div class="farmer-photo">
+                        <img src="/AgriBridge-AI/image/farmer.png" alt="Ramesh Jadhav">
+                    </div>
+
+                    <div class="farmer-info">
+
+                        <h3>Ramesh Jadhav</h3>
+
+                        <p>
+                            <i class="fa-solid fa-phone"></i>
+                            9876543214
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Kolhapur, Maharashtra
+                        </p>
+
+                        <div class="farmer-meta">
+                            <span>Crops: 8</span>
+                            <span>Joined: 02 Jul 2024</span>
+                        </div>
+
+                    </div>
+
+                    <div class="farmer-status">
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                        <div class="action-buttons">
+                            <button class="view-btn" type="button">View</button>
+                            <button class="edit-btn" type="button">Edit</button>
+                            <button class="delete-btn" type="button">Delete</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FARMER 6 -->
+                <article class="farmer-card">
+
+                    <div class="farmer-photo">
+                        <img src="/AgriBridge-AI/image/farmer.png" alt="Ganesh Pawar">
+                    </div>
+
+                    <div class="farmer-info">
+
+                        <h3>Ganesh Pawar</h3>
+
+                        <p>
+                            <i class="fa-solid fa-phone"></i>
+                            9876543215
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Ahmednagar, Maharashtra
+                        </p>
+
+                        <div class="farmer-meta">
+                            <span>Crops: 5</span>
+                            <span>Joined: 09 Jul 2024</span>
+                        </div>
+
+                    </div>
+
+                    <div class="farmer-status">
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                        <div class="action-buttons">
+                            <button class="view-btn" type="button">View</button>
+                            <button class="edit-btn" type="button">Edit</button>
+                            <button class="delete-btn" type="button">Delete</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FARMER 7 -->
+                <article class="farmer-card">
+
+                    <div class="farmer-photo">
+                        <img src="/AgriBridge-AI/image/farmer.png" alt="Mahesh Pawar">
+                    </div>
+
+                    <div class="farmer-info">
+
+                        <h3>Mahesh Pawar</h3>
+
+                        <p>
+                            <i class="fa-solid fa-phone"></i>
+                            9876543216
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Pune, Maharashtra
+                        </p>
+
+                        <div class="farmer-meta">
+                            <span>Crops: 3</span>
+                            <span>Joined: 15 Jul 2024</span>
+                        </div>
+
+                    </div>
+
+                    <div class="farmer-status">
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                        <div class="action-buttons">
+                            <button class="view-btn" type="button">View</button>
+                            <button class="edit-btn" type="button">Edit</button>
+                            <button class="delete-btn" type="button">Delete</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FARMER 8 -->
+                <article class="farmer-card">
+
+                    <div class="farmer-photo">
+                        <img src="/AgriBridge-AI/image/farmer.png" alt="Sunil Pawar">
+                    </div>
+
+                    <div class="farmer-info">
+
+                        <h3>Sunil Pawar</h3>
+
+                        <p>
+                            <i class="fa-solid fa-phone"></i>
+                            9876543217
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Solapur, Maharashtra
+                        </p>
+
+                        <div class="farmer-meta">
+                            <span>Crops: 9</span>
+                            <span>Joined: 21 Jul 2024</span>
+                        </div>
+
+                    </div>
+
+                    <div class="farmer-status">
+
+                        <span class="status active-status">
+                            Active
+                        </span>
+
+                        <div class="action-buttons">
+                            <button class="view-btn" type="button">View</button>
+                            <button class="edit-btn" type="button">Edit</button>
+                            <button class="delete-btn" type="button">Delete</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>

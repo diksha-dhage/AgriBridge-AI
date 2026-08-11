@@ -1,0 +1,430 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --green: #2d8235;
+  --dark-green: #087b36;
+  --border: #dddddd;
+  --placeholder: #999999;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #ffffff;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+
+/* =========================================
+   MAIN LOGIN PAGE
+   ========================================= */
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 47% 53%;
+  background: #ffffff;
+}
+
+
+/* =========================================
+   LEFT HERO PANEL
+   ========================================= */
+
+.hero-panel {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+
+  background-image: url("/AgriBridge-AI/image/download\ \(8\).jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* Slight white/light overlay to match the reference */
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 225, 0.28);
+  pointer-events: none;
+}
+
+
+/* Main hero text */
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+
+  margin-top: 25.5vh;
+
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 50px;
+  line-height: 1.15;
+  font-weight: 800;
+  color: #111111;
+  margin-bottom: 23px;
+}
+
+.hero-content h1 span {
+  color: #087f3a;
+  text-shadow:
+  -1px -1px 0 rgb(255, 255, 255),
+     1px -1px 0 rgb(247, 246, 246),
+    -1px  1px 0 rgb(255, 250, 250),
+     1px  1px 0 rgb(254, 253, 253);
+}
+
+.hero-content h2 {
+  font-size: 20px;
+  line-height: 1.45;
+  font-weight: 800;
+  color: #ffffff;
+  /* text-shadow:
+  -1px -1px 0 rgb(255, 255, 255),
+     1px -1px 0 rgb(247, 246, 246),
+    -1px  1px 0 rgb(255, 250, 250),
+     1px  1px 0 rgb(254, 253, 253); */
+}
+
+
+/* =========================================
+   HERO FOOTER
+   ========================================= */
+
+.hero-footer {
+  position: absolute;
+  z-index: 1;
+
+  left: 0;
+  right: 0;
+  bottom: 22vh;
+
+  text-align: center;
+}
+
+.hero-footer strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222222;
+}
+
+.hero-footer strong span {
+  color: #07853d;
+}
+
+.hero-footer small {
+  display: block;
+  margin-top: 7px;
+
+  font-size: 9px;
+  font-weight: 700;
+  color: #111111;
+}
+
+
+/* =========================================
+   RIGHT LOGIN PANEL
+   ========================================= */
+
+.login-panel {
+  min-height: 100vh;
+  background: #ffffff;
+
+  display: flex;
+  justify-content: center;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 458px;
+
+  padding: 13px 0 40px;
+}
+
+
+/* =========================================
+   LOGIN HEADING
+   ========================================= */
+
+.login-heading h1 {
+  font-size: 25px;
+  line-height: 1.2;
+  font-weight: 800;
+
+  color: #080808;
+
+  margin-bottom: 3px;
+}
+
+.login-heading p {
+  font-size: 16px;
+  color: #999999;
+}
+
+
+/* =========================================
+   FORM
+   ========================================= */
+
+#loginForm {
+  margin-top: 5px;
+}
+
+
+/* =========================================
+   INPUTS
+   ========================================= */
+
+.input-group {
+  position: relative;
+  width: 100%;
+
+  margin-top: 26px;
+}
+
+.input-group input {
+  width: 100%;
+  height: 70px;
+
+  padding: 0 18px;
+
+  border: 1px solid var(--border);
+  border-radius: 6px;
+
+  outline: none;
+
+  color: #222222;
+  background: #ffffff;
+
+  font-size: 16px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.input-group input::placeholder {
+  color: var(--placeholder);
+}
+
+.input-group input:focus {
+  border-color: var(--green);
+
+  box-shadow: 0 0 0 2px rgba(45, 130, 53, 0.08);
+}
+
+
+/* Password input */
+
+.password-group {
+  margin-top: 26px;
+}
+
+.password-group input {
+  padding-right: 55px;
+}
+
+
+/* =========================================
+   PASSWORD TOGGLE
+   ========================================= */
+
+.password-toggle {
+  position: absolute;
+
+  right: 17px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  border: none;
+  background: transparent;
+
+  color: #111111;
+
+  cursor: pointer;
+
+  font-size: 19px;
+
+  padding: 5px;
+}
+
+.password-toggle:hover {
+  color: var(--green);
+}
+
+
+/* =========================================
+   FORGOT PASSWORD
+   ========================================= */
+
+.forgot-row {
+  display: flex;
+  justify-content: flex-end;
+
+  margin-top: 27px;
+}
+
+.forgot-row button {
+  border: none;
+  background: transparent;
+
+  color: var(--green);
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.forgot-row button:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   LOGIN BUTTON
+   ========================================= */
+
+.login-btn {
+  width: 100%;
+  height: 67px;
+
+  margin-top: 67px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: var(--green);
+
+  color: #ffffff;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 2px 3px rgba(0, 0, 0, 0.18);
+
+  transition:
+    background 0.2s ease,
+    transform 0.15s ease;
+}
+
+.login-btn:hover {
+  background: #26732d;
+}
+
+.login-btn:active {
+  transform: translateY(1px);
+}
+
+
+/* =========================================
+   FORM MESSAGE
+   ========================================= */
+
+.message {
+  min-height: 20px;
+
+  margin-top: 13px;
+
+  text-align: center;
+
+  font-size: 13px;
+  color: #d12f2f;
+}
+
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 850px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-panel {
+    min-height: 380px;
+  }
+
+  .hero-content {
+    margin-top: 100px;
+  }
+
+  .hero-footer {
+    bottom: 35px;
+  }
+
+  .login-panel {
+    min-height: auto;
+  }
+
+  .login-container {
+    max-width: 650px;
+    padding: 35px 25px 50px;
+  }
+}
+
+
+@media (max-width: 500px) {
+  .hero-panel {
+    min-height: 320px;
+  }
+
+  .hero-content {
+    margin-top: 75px;
+    padding: 0 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 27px;
+  }
+
+  .hero-content h2 {
+    font-size: 17px;
+  }
+
+  .hero-footer {
+    bottom: 25px;
+  }
+
+  .login-container {
+    padding: 28px 18px 40px;
+  }
+
+  .login-heading h1 {
+    font-size: 23px;
+  }
+
+  .input-group input {
+    height: 62px;
+  }
+
+  .login-btn {
+    height: 60px;
+    margin-top: 55px;
+  }
+}

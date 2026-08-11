@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriBridge AI - Admin Dashboard</title>
+
+  <!-- Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="/AgriBridge-AI/Admin-Panel/Css-pages/Admin-Dashboard.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand-area">
+        <div class="brand">
+          <span>AgriBridge</span> AI
+        </div>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle sidebar">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <div class="admin-area">
+        <button class="notification-btn" aria-label="Notifications">
+          <i class="fa-regular fa-bell"></i>
+          <span class="notification-dot"></span>
+        </button>
+
+        <div class="admin-profile">
+          <div class="avatar">
+            <i class="fa-solid fa-user-tie"></i>
+          </div>
+          <div class="admin-text">
+            <strong>Welcome,Admin</strong>
+            <span>Administrator</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-layout">
+
+      <!-- Sidebar -->
+      <aside class="sidebar" id="sidebar">
+    
+        <nav class="nav-menu">
+          <button class="nav-item active" data-page="Dashboard">
+            <i class="fa-solid fa-house"></i>
+            <span>Dashboard</span>
+          </button>
+
+          <button class="nav-item" data-page="Manage Farmers">
+            <i class="fa-solid fa-user-plus"></i>
+            <a href="/AgriBridge-AI/Admin-Panel/Html-pages/Manage-Farmers.html" style="text-decoration: none; color: inherit;">
+              <span>Manage Farmers</span>
+            </a>
+          </button>
+
+          <button class="nav-item" data-page="Manage Buyers">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Manage Buyers</span>
+          </button>
+
+          <button class="nav-item" data-page="Manage Crops">
+            <i class="fa-solid fa-table-cells"></i>
+            <span>Manage Crops</span>
+          </button>
+
+          <button class="nav-item" data-page="Analytics">
+            <i class="fa-solid fa-chart-column"></i>
+            <span>Analytics</span>
+          </button>
+
+          <button class="nav-item" data-page="Reports & Revenue">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Reports &amp; Revenue</span>
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="content">
+        <section class="welcome">
+          <h1 id="pageTitle">Welcome Back , Admin !</h1>
+          <p>What’s Happening Across AgriBridge</p>
+        </section>
+
+        <section class="overview">
+          <h2>Dashboard Overview</h2>
+
+          <div class="cards">
+
+            <article class="stat-card">
+              <div class="card-icon">
+                <i class="fa-solid fa-seedling"></i>
+              </div>
+              <div class="card-info">
+                <div class="card-title">Farmers</div>
+                <div class="number">285</div>
+                <div class="label">Total Farmers</div>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <div class="card-info">
+                <div class="card-title">Buyer</div>
+                <div class="number">85</div>
+                <div class="label">Total Buyers</div>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <div class="card-icon">
+                <i class="fa-solid fa-wheat-awn"></i>
+              </div>
+              <div class="card-info">
+                <div class="card-title">Crops</div>
+                <div class="number">144</div>
+                <div class="label">Total Crops</div>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <div class="card-icon">
+                <i class="fa-solid fa-clipboard-list"></i>
+              </div>
+              <div class="card-info">
+                <div class="card-title">Orders</div>
+                <div class="number">230</div>
+                <div class="label">Total Orders</div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="/AgriBridge-AI/Admin-Panel/Js-pages/Admin-Dashboard.js"></script>
+</body>
+</html>

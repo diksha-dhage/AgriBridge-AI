@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AgriBridge AI - Admin Login</title>
+
+  <!-- Your existing CSS -->
+
+  <link rel="stylesheet" href="/AgriBridge-AI/Admin-Panel/Css-pages/Admin-Login.css">
+
+  <!-- Font Awesome (for eye icon) -->
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+</head>
+
+<body>
+
+  <!-- LEFT SIDE -->
+
+  <section class="hero-panel">
+    <div class="hero-overlay"></div>
+
+```
+<div class="hero-content">
+  <h1>
+    <span>AgriBridge</span> AI
+  </h1>
+
+  <h2>
+    Manage Farmers,<br>
+    Buyers &amp; Crops Effectively
+  </h2>
+</div>
+
+<div class="hero-footer">
+  <div>
+    <strong><span>AgriBridge</span> AI</strong>
+    <small>Admin panel</small>
+  </div>
+</div>
+```
+
+  </section>
+
+  <!-- RIGHT SIDE -->
+
+  <section class="login-panel">
+    <div class="login-container">
+
+```
+  <div class="login-heading">
+    <h1>Welcome Back!</h1>
+    <p>Login to your Admin account</p>
+  </div>
+
+  <form
+    id="loginForm"
+    action="/AgriBridge-AI/Admin-Panel/Admin-Login.js"
+    method="POST"
+  >
+
+    <!-- Email -->
+    <div class="input-group">
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Email Address"
+        autocomplete="email"
+        required
+      >
+    </div>
+
+
+    <!-- Password -->
+    <div class="input-group password-group">
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Password"
+        autocomplete="current-password"
+        required
+      >
+
+      <button
+        type="button"
+        class="password-toggle"
+        id="passwordToggle"
+        aria-label="Show password"
+      >
+        <i class="fa-regular fa-eye"></i>
+      </button>
+    </div>
+
+
+    <!-- Forgot password -->
+    <div class="forgot-row">
+      <button type="button" id="forgotPassword">
+        Forget Password ?
+      </button>
+    </div>
+
+
+    <!-- Login -->
+    <button type="submit" class="login-btn">
+      Login
+    </button>
+
+    <p class="message" id="message"></p>
+
+  </form>
+
+</div>
+```
+
+  </section>
+
+  <!-- Your existing JavaScript -->
+
+  <script src="/AgriBridge-AI/Admin-Panel/Js-pages/Admin-Login.js"></script>
+
+</body>
+</html>
